@@ -96,6 +96,7 @@
   align-items: center;
   padding: 124px 0 80px;
 }
+.imm > .shell { min-width: 0; width: 100%; }
 .imm-grid {
   display: grid;
   grid-template-columns: 1.02fr 0.98fr;
@@ -232,7 +233,7 @@
 
 @media (max-width: 1000px) {
   .imm-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 46px;
   }
   .imm {

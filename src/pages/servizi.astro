@@ -24,10 +24,10 @@ import Layout from "../layouts/Layout.astro";
           <div class="orbit-wrap">
             <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
             <div class="spin">
-              <div class="orbit-node" style="transform:translate(0,-200px)"><i data-lucide="route" class="ic"></i><b>Processi</b><small>as-is / to-be</small></div>
-              <div class="orbit-node" style="transform:translate(195px,40px)"><i data-lucide="box" class="ic"></i><b>Software</b><small>fit reale</small></div>
-              <div class="orbit-node" style="transform:translate(-30px,195px)"><i data-lucide="users-round" class="ic"></i><b>Adozione</b><small>roadmap</small></div>
-              <div class="orbit-node" style="transform:translate(-200px,30px)"><i data-lucide="clipboard-check" class="ic"></i><b>QA UX</b><small>pre-release</small></div>
+              <div class="orbit-node" style="transform:translate(0,clamp(-200px,-30vw,-90px))"><i data-lucide="route" class="ic"></i><b>Processi</b><small>as-is / to-be</small></div>
+              <div class="orbit-node" style="transform:translate(min(195px,30vw),min(40px,6vw))"><i data-lucide="box" class="ic"></i><b>Software</b><small>fit reale</small></div>
+              <div class="orbit-node" style="transform:translate(max(-30px,-5vw),min(195px,30vw))"><i data-lucide="users-round" class="ic"></i><b>Adozione</b><small>roadmap</small></div>
+              <div class="orbit-node" style="transform:translate(max(-200px,-30vw),min(30px,5vw))"><i data-lucide="clipboard-check" class="ic"></i><b>QA UX</b><small>pre-release</small></div>
             </div>
             <div class="orbit-core"><div><b>Decisione<br>difendibile</b><small>core</small></div></div>
           </div>
@@ -87,7 +87,7 @@ import Layout from "../layouts/Layout.astro";
             </ul></div>
           </div></div>
           <strong>Passo successivo</strong>
-          <a class="arrow" href="/software-fit-sprint" data-nav>Prenota un primo confronto <i data-lucide="arrow-right"></i></a>
+          <a class="arrow" href="/software-fit-sprint" data-nav>Scopri lo Sprint <i data-lucide="arrow-right"></i></a>
         </div>
         <!-- Website Evolution -->
         <div class="offer reveal d2">

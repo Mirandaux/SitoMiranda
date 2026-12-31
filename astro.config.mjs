@@ -8,5 +8,9 @@ export default defineConfig({
   trailingSlash: "never",
   output: "server",
   adapter: vercel(),
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.endsWith("/casi/scuola-sacra-famiglia"),
+    }),
+  ],
 });
