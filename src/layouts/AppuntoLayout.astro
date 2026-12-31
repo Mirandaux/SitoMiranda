@@ -24,7 +24,7 @@ const {
   offerHref = "/software-fit-sprint",
   offerCta = "Scopri il Sprint",
   ctaH2 = "Se hai un processo che non funziona, parliamone.",
-  ctaP = "Una call di triage da 30 minuti. Raccontami dove si blocca il lavoro e capiamo se posso aiutarti.",
+  ctaP = "Un primo confronto. Raccontami dove si blocca il lavoro e capiamo se posso aiutarti.",
 } = Astro.props;
 
 const siteUrl = "https://www.mirandagiaccon.it";
@@ -92,7 +92,7 @@ const dateFormatted = new Date(date).toLocaleDateString("it-IT", {
         <h2 style="margin-top:14px;">{ctaH2}</h2>
         <p>{ctaP}</p>
         <div class="cta-row">
-          <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota la call di triage</a>
+          <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota un primo confronto</a>
         </div>
       </div>
     </div>

@@ -3,8 +3,8 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout
-  title="Miranda · Servizi: otto offerte, un sistema di decisione"
-  description="Il portfolio di Miranda come sistema di decisione: entry, upsell, ricorrenti e leva con partner dev. Tempi fissi, anti-scope esplicito."
+  title="Miranda · Servizi di progettazione software, UX e QA"
+  description="Devi scegliere un gestionale, progettare un software o migliorare qualcosa che usi già? Partiamo dalle attività da svolgere, dagli strumenti presenti e dalle difficoltà che incontrano le persone."
   page="servizi"
   bg='data-max="120" data-link="150" data-accent="0.09" data-speed="0.13"'
 >
@@ -14,20 +14,20 @@ import Layout from "../layouts/Layout.astro";
       <div class="lead-2col" style="align-items:center;">
         <div>
           <div class="eyebrow reveal">Servizi</div>
-          <h1 class="reveal d1">Otto offerte. Un solo sistema di decisione.</h1>
-          <p class="reveal d2">Non è un listino di servizi a caso. Ogni offerta è un punto dello stesso sistema: capire i processi, scegliere bene, far adottare, tenere alta la qualità. Si entra da dove serve.</p>
+          <h1 class="reveal d1">Da quale problema partiamo?</h1>
+          <p class="reveal d2">Devi scegliere un gestionale, progettare un software o migliorare qualcosa che usi già? Partiamo dalle attività da svolgere, dagli strumenti presenti e dalle difficoltà che incontrano le persone.</p>
           <div class="cta-row reveal d3">
-            <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota la call di triage</a>
+            <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota un primo confronto</a>
           </div>
         </div>
         <div class="reveal d2">
           <div class="orbit-wrap">
             <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
             <div class="spin">
-              <div class="orbit-node" style="transform:translate(0,-200px)"><i data-lucide="route" class="ic"></i><b>Processi</b><small>as-is / to-be</small></div>
-              <div class="orbit-node" style="transform:translate(195px,40px)"><i data-lucide="box" class="ic"></i><b>Software</b><small>fit reale</small></div>
-              <div class="orbit-node" style="transform:translate(-30px,195px)"><i data-lucide="users-round" class="ic"></i><b>Adozione</b><small>roadmap</small></div>
-              <div class="orbit-node" style="transform:translate(-200px,30px)"><i data-lucide="clipboard-check" class="ic"></i><b>QA UX</b><small>pre-release</small></div>
+              <div class="orbit-node" style="transform:translate(0,clamp(-200px,-30vw,-90px))"><i data-lucide="route" class="ic"></i><b>Processi</b><small>as-is / to-be</small></div>
+              <div class="orbit-node" style="transform:translate(min(195px,30vw),min(40px,6vw))"><i data-lucide="box" class="ic"></i><b>Software</b><small>fit reale</small></div>
+              <div class="orbit-node" style="transform:translate(max(-30px,-5vw),min(195px,30vw))"><i data-lucide="users-round" class="ic"></i><b>Adozione</b><small>roadmap</small></div>
+              <div class="orbit-node" style="transform:translate(max(-200px,-30vw),min(30px,5vw))"><i data-lucide="clipboard-check" class="ic"></i><b>QA UX</b><small>pre-release</small></div>
             </div>
             <div class="orbit-core"><div><b>Decisione<br>difendibile</b><small>core</small></div></div>
           </div>
@@ -40,9 +40,28 @@ import Layout from "../layouts/Layout.astro";
   <section class="section tight">
     <div class="shell">
 
+      <h2 class="h2-cinema">Di cosa hai bisogno?</h2>
+      <div class="offers grid-3cols">
+        <a class="offer reveal d1" href="/software-fit-sprint" data-nav>
+          <h3>Scegliere prima di investire</h3>
+          <p>Capire bisogni, vincoli e criteri per confrontare le alternative.</p>
+          <span class="arrow">Software Fit Sprint <i data-lucide="arrow-right"></i></span>
+        </a>
+        <a class="offer reveal d2" href="/software-su-misura" data-nav>
+          <h3>Progettare ciò che manca</h3>
+          <p>Trasformare un’esigenza in flussi, requisiti e interfacce.</p>
+          <span class="arrow">Software su misura <i data-lucide="arrow-right"></i></span>
+        </a>
+        <a class="offer reveal d3" href="/qa" data-nav>
+          <h3>Migliorare ciò che esiste</h3>
+          <p>Individuare ostacoli di usabilità, errori e incoerenze.</p>
+          <span class="arrow">UX e QA <i data-lucide="arrow-right"></i></span>
+        </a>
+      </div>
+
       <!-- ENTRY -->
       <div class="tier-head reveal">
-        <span class="tnum">01</span><h3>Entry</h3>
+        <span class="tnum">01</span><h3>Da dove iniziare</h3>
         <span class="tdesc">Da qui parte quasi tutto. Decisione e allineamento, prima di spendere.</span>
       </div>
       <div class="offers">
@@ -51,11 +70,13 @@ import Layout from "../layouts/Layout.astro";
           <span class="flag">Core</span>
           <div class="tier">Decision sprint</div>
           <h3>Software Fit Sprint</h3>
-          <p>Scegli, valida o scarta una decisione software partendo dai processi reali, non dalle demo del fornitore.</p>
+          <p><strong>Quando serve</strong><br />Scegli, valida o scarta una decisione software partendo dai processi reali, non dalle demo del fornitore.</p>
+          <p><strong>Come lavoriamo</strong><br />Confrontiamo i processi e pesiamo i criteri di scelta.</p>
+          <strong>Durata e costo</strong>
           <div class="price"><b>€1.500</b><span>fisso · 2 settimane</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul>
+            <div><h5>Cosa ricevi</h5><ul>
               <li>mappa processi as-is e to-be</li><li>identificazione dei colli di bottiglia</li>
               <li>criteri di scelta guidati dalla UX</li><li>shortlist di 2-3 soluzioni o validazione di una scelta</li>
               <li>matrice decisionale con pro, contro, costi, limiti e rischi</li><li>roadmap di adozione</li>
@@ -65,17 +86,20 @@ import Layout from "../layouts/Layout.astro";
               <li>PM dell'implementazione</li><li>supporto continuativo</li>
             </ul></div>
           </div></div>
-          <a class="arrow" href="/software-fit-sprint" data-nav>Prenota la call di triage <i data-lucide="arrow-right"></i></a>
+          <strong>Passo successivo</strong>
+          <a class="arrow" href="/software-fit-sprint" data-nav>Scopri lo Sprint <i data-lucide="arrow-right"></i></a>
         </div>
         <!-- Website Evolution -->
         <div class="offer reveal d2">
-          <div class="tier">Entry</div>
+          <div class="tier">Da dove iniziare</div>
           <h3>Website Evolution &amp; Adoption Check</h3>
-          <p>Capisci se un sito recente regge ancora il business e cosa far evolvere nei prossimi 3-6 mesi, senza rifare tutto.</p>
+          <p><strong>Quando serve</strong><br />Capisci se un sito recente regge ancora il business e cosa far evolvere nei prossimi 3-6 mesi, senza rifare tutto.</p>
+          <p><strong>Come lavoriamo</strong><br />Esaminiamo i percorsi a partire dai dati di utilizzo disponibili.</p>
+          <strong>Durata e costo</strong>
           <div class="price"><b>€1.200</b><span>fisso · 1 settimana</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul>
+            <div><h5>Cosa ricevi</h5><ul>
               <li>audit UX e di business</li><li>analisi dell'uso reale, quando ci sono i dati</li>
               <li>gap analysis</li><li>roadmap di evoluzione</li><li>cosa fare, cosa non fare, cosa rimandare</li>
             </ul></div>
@@ -83,17 +107,20 @@ import Layout from "../layouts/Layout.astro";
               <li>redesign completo</li><li>sviluppo</li><li>produzione contenuti estesa</li><li>SEO o advertising</li>
             </ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/website-evolution" data-nav>Invia il link + obiettivo <i data-lucide="arrow-right"></i></a>
         </div>
         <!-- Software su misura -->
         <div class="offer reveal d3">
           <div class="tier">Progettazione</div>
           <h3>Progettazione software su misura</h3>
-          <p>Trasforma processi complessi in software progettato sui flussi reali, con requisiti chiari e criteri di adozione, prima di scrivere codice.</p>
-          <div class="price"><b>Su preventivo</b><span>dopo call di triage</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <p><strong>Quando serve</strong><br />Trasforma processi complessi in software progettato sui flussi reali, con requisiti chiari e criteri di adozione, prima di scrivere codice.</p>
+          <p><strong>Come lavoriamo</strong><br />Ricostruiamo i flussi e definiamo i requisiti con chi sviluppa.</p>
+          <strong>Durata e costo</strong>
+          <div class="price"><b>Su preventivo</b><span>dopo il primo confronto</span></div>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul>
+            <div><h5>Cosa ricevi</h5><ul>
               <li>mappa processi as-is e to-be</li><li>user flows e architettura funzionale</li>
               <li>requisiti funzionali prioritizzati</li><li>wireframe o prototipo concettuale</li>
               <li>criteri di accettazione per il dev</li><li>handoff e roadmap a fasi</li>
@@ -103,13 +130,14 @@ import Layout from "../layouts/Layout.astro";
               <li>manutenzione del codice</li><li>helpdesk utenti</li>
             </ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/software-su-misura" data-nav>Scopri il servizio <i data-lucide="arrow-right"></i></a>
         </div>
       </div>
 
       <!-- UPSELL -->
       <div class="tier-head reveal">
-        <span class="tnum">02</span><h3>Upsell mirati</h3>
+        <span class="tnum">02</span><h3>Interventi mirati</h3>
         <span class="tdesc">Quando la decisione è presa e serve togliere attrito su un punto preciso.</span>
       </div>
       <div class="offers">
@@ -117,13 +145,16 @@ import Layout from "../layouts/Layout.astro";
         <div class="offer reveal d2">
           <div class="tier">Upsell</div>
           <h3>CRO / Adoption Sprint</h3>
-          <p>Migliora conversione o adozione togliendo attrito misurabile da un funnel o una feature alla volta.</p>
-          <div class="price"><b>€3.500</b><span>indicativo</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <p><strong>Quando serve</strong><br />Migliora conversione o adozione togliendo attrito misurabile da un funnel o una feature alla volta.</p>
+          <p><strong>Come lavoriamo</strong><br />Isoliamo un passaggio critico e valutiamo possibili interventi.</p>
+          <strong>Durata e costo</strong>
+          <div class="price"><b>€3.500</b><span>indicativo · durata da concordare</span></div>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul><li>mappa dell'attrito</li><li>evidenze qualitative e quantitative, quando disponibili</li><li>backlog prioritizzato</li><li>piano di test</li><li>criteri di successo</li></ul></div>
+            <div><h5>Cosa ricevi</h5><ul><li>mappa dell'attrito</li><li>evidenze qualitative e quantitative, quando disponibili</li><li>backlog prioritizzato</li><li>piano di test</li><li>criteri di successo</li></ul></div>
             <div class="exc"><h5>Non include</h5><ul><li>CRO continuativa</li><li>gestione campagne</li><li>implementazione tecnica</li></ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/contatti" data-nav>Porta 1 funnel o feature <i data-lucide="arrow-right"></i></a>
         </div>
       </div>
@@ -138,45 +169,54 @@ import Layout from "../layouts/Layout.astro";
         <div class="offer reveal d1">
           <div class="tier">Ricorrente</div>
           <h3>UX/UI QA &amp; Functional Testing</h3>
-          <p>Testo flussi reali ed edge case prima delle release, così meno bug di esperienza arrivano in produzione.</p>
+          <p><strong>Quando serve</strong><br />Testo flussi reali ed edge case prima delle release, così meno bug di esperienza arrivano in produzione.</p>
+          <p><strong>Come lavoriamo</strong><br />Proviamo i percorsi concordati prima del rilascio.</p>
+          <strong>Durata e costo</strong>
           <div class="price"><b>€800</b><span>/ mese · 3-6 mesi</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul><li>test dei flussi UX/UI</li><li>functional testing dal punto di vista utente</li><li>report di release con severità e priorità</li><li>checklist UX</li></ul></div>
+            <div><h5>Cosa ricevi</h5><ul><li>test dei flussi UX/UI</li><li>functional testing dal punto di vista utente</li><li>report di release con severità e priorità</li><li>checklist UX</li></ul></div>
             <div class="exc"><h5>Non include</h5><ul><li>security testing</li><li>performance e load testing</li><li>automazione</li></ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/qa" data-nav>Attiva un mese pilota <i data-lucide="arrow-right"></i></a>
         </div>
         <!-- Retainer -->
         <div class="offer reveal d2">
           <div class="tier">Premium</div>
           <h3>Retainer UX / QA leggero</h3>
-          <p>Una presenza mensile leggera di decisione UX e QA per team che vogliono continuità senza assumere.</p>
+          <p><strong>Quando serve</strong><br />Una presenza mensile leggera di decisione UX e QA per team che vogliono continuità senza assumere.</p>
+          <p><strong>Come lavoriamo</strong><br />Pianifichiamo le revisioni in base alle priorità del mese.</p>
+          <strong>Durata e costo</strong>
           <div class="price"><b>€1.500</b><span>/ mese · 6 mesi</span></div>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner">
-            <div><h5>Include</h5><ul><li>review UX ricorrenti</li><li>QA leggero su release o feature concordate</li><li>supporto alle decisioni</li><li>standard UX condivisi</li></ul></div>
+            <div><h5>Cosa ricevi</h5><ul><li>review UX ricorrenti</li><li>QA leggero su release o feature concordate</li><li>supporto alle decisioni</li><li>standard UX condivisi</li></ul></div>
             <div class="exc"><h5>Non include</h5><ul><li>produzione design illimitata</li><li>helpdesk</li><li>sostituzione completa del PM</li></ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/contatti" data-nav>Valuta il retainer-fit check <i data-lucide="arrow-right"></i></a>
         </div>
       </div>
 
       <!-- LEVERAGE -->
       <div class="tier-head reveal">
-        <span class="tnum">04</span><h3>Leva con i partner</h3>
+        <span class="tnum">04</span><h3>Per i partner</h3>
         <span class="tdesc">Un modello chiaro di collaborazione con agenzie e sviluppatori.</span>
       </div>
       <div class="offers" style="grid-template-columns:1fr;">
         <div class="offer reveal d1" style="max-width:none;">
           <div class="tier">Canale</div>
           <h3>Collaborazioni con Partner Dev</h3>
-          <p>Un modello di collaborazione dove io tengo decisione, qualità UX e handoff, il partner gestisce la delivery. Ruoli chiari, meno rework, più fiducia del cliente.</p>
-          <button class="toggle" aria-expanded="false">Cosa include e cosa no <i data-lucide="chevron-down"></i></button>
+          <p><strong>Quando serve</strong><br />Un modello di collaborazione dove io tengo decisione, qualità UX e handoff, il partner gestisce la delivery. Ruoli chiari, meno rework, più fiducia del cliente.</p>
+          <p><strong>Come lavoriamo</strong><br />Dividiamo le responsabilità tra progettazione UX e sviluppo.</p>
+          <p><strong>Durata e costo</strong><br />Da definire insieme in base al progetto.</p>
+          <button class="toggle" aria-expanded="false">Cosa ricevi e cosa resta escluso <i data-lucide="chevron-down"></i></button>
           <div class="detail"><div class="detail-inner" style="grid-template-columns:1fr 1fr;display:grid;gap:24px;">
-            <div><h5>Include</h5><ul><li>standard di handoff</li><li>modello di offerta condiviso</li><li>chiarezza dei ruoli</li><li>modello di referral o revenue share</li></ul></div>
+            <div><h5>Cosa ricevi</h5><ul><li>standard di handoff</li><li>modello di offerta condiviso</li><li>chiarezza dei ruoli</li><li>modello di referral o revenue share</li></ul></div>
             <div class="exc"><h5>Non include</h5><ul><li>delivery tecnica</li><li>gestione vendite completa per il partner</li></ul></div>
           </div></div>
+          <strong>Passo successivo</strong>
           <a class="arrow" href="/partner" data-nav>Proponi una partnership <i data-lucide="arrow-right"></i></a>
         </div>
       </div>
@@ -189,9 +229,9 @@ import Layout from "../layouts/Layout.astro";
     <div class="shell">
       <div class="cta-band reveal">
         <div class="eyebrow center" style="justify-content:center;">Non sai da dove partire?</div>
-        <h2 style="margin-top:14px;">Partiamo da una call di triage.</h2>
+        <h2 style="margin-top:14px;">Partiamo da un primo confronto.</h2>
         <p>Mi dici cosa devi decidere. Io ti indico l'offerta giusta, o ti dico che non sono il fit e chi può aiutarti meglio.</p>
-        <div class="cta-row"><a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota la call di triage</a></div>
+        <div class="cta-row"><a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota un primo confronto</a></div>
       </div>
     </div>
   </section>

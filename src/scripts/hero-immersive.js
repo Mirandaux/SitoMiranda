@@ -101,7 +101,7 @@
   /* ---------- status chip cycle ---------- */
   const statusText = document.getElementById("heroStatus");
   if (statusText && !RM) {
-    const STAT = ["sessione di triage", "mappatura as-is", "criteri condivisi", "analisi adozione", "matrice + rischi"];
+    const STAT = ["primo confronto", "mappatura as-is", "criteri condivisi", "analisi adozione", "matrice + rischi"];
     let si = 0;
     setInterval(() => { si = (si + 1) % STAT.length; statusText.textContent = STAT[si]; }, 2800);
   }

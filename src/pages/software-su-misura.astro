@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro";
 
 <Layout
   title="Miranda · Progettazione software su misura"
-  description="Prima progettato bene, poi sviluppato. Aiuto aziende a trasformare processi complessi in software con requisiti chiari, UX solida e criteri di adozione definiti prima di scrivere codice."
+  description="Quando gestionali, fogli Excel e procedure manuali non bastano più, ricostruisco il lavoro: chi fa cosa, quali dati servono e dove si interrompe il flusso. Da qui progetto requisiti, percorsi e interfacce."
   page="servizi"
   bg='data-max="122" data-link="150" data-accent="0.10" data-speed="0.13"'
 >
@@ -18,10 +18,10 @@ import Layout from "../layouts/Layout.astro";
             <span class="pill wine"><span class="dot"></span>UX &amp; Product Consulting</span>
             <span class="pill">Preventivo su misura</span>
           </div>
-          <h1 class="reveal d1">Software su misura, prima progettato bene. Poi sviluppato.</h1>
-          <p class="lede reveal d2">Aiuto aziende e team a trasformare processi complessi in software progettati sui flussi reali, con requisiti chiari, UX solida e criteri di adozione definiti prima di scrivere codice.</p>
+          <h1 class="reveal d1">Un software su misura parte da come lavorano le persone.</h1>
+          <p class="lede reveal d2">Quando gestionali, fogli Excel e procedure manuali non bastano più, ricostruisco il lavoro: chi fa cosa, quali dati servono e dove si interrompe il flusso. Da qui progetto requisiti, percorsi e interfacce.</p>
           <div class="cta-row reveal d3">
-            <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota la call di triage</a>
+            <a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota un primo confronto</a>
             <a class="btn btn-secondary btn-lg magnetic" href="/metodo" data-nav>Vedi il metodo</a>
           </div>
         </div>
@@ -92,16 +92,15 @@ import Layout from "../layouts/Layout.astro";
   <!-- FIT / NON-FIT -->
   <section class="section tight">
     <div class="shell">
-      <div class="section-head reveal"><div class="eyebrow">Per chi è</div><h2 class="h2-cinema">Confini chiari da subito.</h2></div>
+      <div class="section-head reveal"><div class="eyebrow">Per chi è</div><h2 class="h2-cinema">Ti riconosci?</h2></div>
       <div class="fit-grid reveal d1" style="margin-top:32px;">
         <div class="fit yes">
           <h4><span class="mk"><i data-lucide="check" style="width:16px;height:16px"></i></span>È fit se</h4>
           <ul>
-            <li><i data-lucide="check"></i> stai valutando un gestionale, un tool interno o un sistema su misura</li>
-            <li><i data-lucide="check"></i> hai processi operativi complessi che nessun software standard copre bene</li>
-            <li><i data-lucide="check"></i> vuoi digitalizzare flussi interni e hai un team dev o un partner tecnico</li>
-            <li><i data-lucide="check"></i> hai già avuto un software non adottato e non vuoi ripetere lo stesso errore</li>
-            <li><i data-lucide="check"></i> cerchi qualcuno che progetti prima di costruire</li>
+            <li><i data-lucide="check"></i> Gli stessi dati vengono inseriti in più strumenti.</li>
+            <li><i data-lucide="check"></i> Per sapere a che punto è un’attività devi chiedere a diverse persone.</li>
+            <li><i data-lucide="check"></i> Le eccezioni vengono gestite fuori dal software.</li>
+            <li><i data-lucide="check"></i> Sai cosa vorresti ottenere, ma non come trasformarlo in un progetto.</li>
           </ul>
         </div>
         <div class="fit no">
@@ -121,13 +120,13 @@ import Layout from "../layouts/Layout.astro";
   <!-- COME FUNZIONA -->
   <section class="section tight">
     <div class="shell">
-      <div class="section-head reveal"><div class="eyebrow">Processo</div><h2 class="h2-cinema">Come funziona in pratica.</h2><p>Cinque fasi con input e output chiari. Ogni fase riduce le ambiguità prima che diventino costi fissi nello sviluppo.</p></div>
+      <div class="section-head reveal"><div class="eyebrow">Processo</div><h2 class="h2-cinema">Come progetto il software.</h2><p>Dall’analisi dei processi ai requisiti, fino alla progettazione di flussi e interfacce.</p></div>
       <div class="steps">
         <div class="step reveal d1">
           <div class="n">0<span class="bg">1</span></div>
           <div>
             <h3>Mappiamo i processi reali</h3>
-            <p>Interviste agli utenti, osservazione dei flussi attuali, identificazione delle eccezioni e dei punti di rottura. Non come dovrebbe funzionare: come funziona davvero, oggi.</p>
+            <p>Interviste agli utenti, osservazione dei flussi attuali, identificazione delle eccezioni e dei punti di rottura. Nelle <a href="/casi#farmacie" data-nav>farmacie</a> il problema era coordinare persone, informazioni e operazioni.</p>
             <div class="io"><span class="lbl">Input</span><span class="pill">accesso a 3-8 persone chiave</span><span class="lbl">Output</span><span class="pill">mappa as-is / to-be</span></div>
           </div>
         </div>
@@ -143,6 +142,7 @@ import Layout from "../layouts/Layout.astro";
           <div class="n">0<span class="bg">3</span></div>
           <div>
             <h3>Disegniamo flussi e architettura funzionale</h3>
+            <p>Per <a href="/casi#sordo" data-nav>Sordo Auto</a> il nuovo flusso ha permesso di eliminare alcuni passaggi e abbandonare due gestionali.</p>
             <p>User flow principali, stati del sistema, logica delle transizioni, casi limite. L'architettura funzionale è la struttura portante: se tiene qui, regge anche in produzione.</p>
             <div class="io"><span class="lbl">Input</span><span class="pill">mappa processi + ruoli</span><span class="lbl">Output</span><span class="pill">user flows + architettura funzionale</span></div>
           </div>
@@ -170,7 +170,19 @@ import Layout from "../layouts/Layout.astro";
   <!-- DELIVERABLES + ANTI-SCOPE -->
   <section class="section tight">
     <div class="shell">
-      <div class="section-head reveal"><div class="eyebrow">Perimetro</div><h2 class="h2-cinema">Cosa consegno e cosa non include.</h2></div>
+      <div class="holo reveal" style="padding:clamp(22px,4vw,48px)">
+        <div class="eyebrow">Il mio ruolo</div>
+        <h2 class="h2-cinema">Dai requisiti al go-live e alla formazione</h2>
+        <p style="margin-top:18px;max-width:76ch">Durante la raccolta dei requisiti mi confronto con il team di sviluppo, che prepara la quotazione della realizzazione. Definisco flussi, requisiti e interfacce; conclusa la progettazione, seguo il progetto come project manager, coordinando cliente e sviluppatori fino al go-live.</p>
+        <p style="margin-top:16px;max-width:76ch">Quando il software è pronto, mi occupo della formazione interna per insegnare alle persone a usarlo nelle attività quotidiane.</p>
+        <p style="margin-top:16px"><strong>La gestione della realizzazione è quotata separatamente dalla progettazione.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="shell">
+      <div class="section-head reveal"><div class="eyebrow">Perimetro</div><h2 class="h2-cinema">Cosa comprende la progettazione.</h2></div>
       <div class="scope-grid reveal d1" style="margin-top:32px;">
         <div class="scope inc">
           <h4><i data-lucide="circle-check"></i> Cosa consegno</h4>
@@ -190,7 +202,7 @@ import Layout from "../layouts/Layout.astro";
           <ul>
             <li>sviluppo e configurazione tecnica</li>
             <li>negoziazione con il vendor</li>
-            <li>PM dell'implementazione (quotato come retainer)</li>
+            <li>gestione della realizzazione (quotata a parte)</li>
             <li>supporto continuativo dopo la roadmap (quotato come retainer)</li>
           </ul>
           <p class="note">Il valore è decidere cosa ha senso fare, prima di investire in esecuzione. Whatever it takes, anche mappare i processi prima di guardare la demo.</p>
@@ -270,7 +282,7 @@ import Layout from "../layouts/Layout.astro";
           <div style="margin-top:16px;display:flex;align-items:baseline;gap:12px;">
             <b style="font-family:var(--font-heading);font-size:30px;font-weight:800;color:#fff;">Su preventivo</b>
           </div>
-          <p style="margin-top:6px;color:var(--on-dark-3);font-size:13.5px;">dopo call di triage</p>
+          <p style="margin-top:6px;color:var(--on-dark-3);font-size:13.5px;">dopo il primo confronto</p>
           <p style="margin-top:14px;font-size:14px;line-height:22px;color:var(--on-dark-2);">Il costo dipende dal numero di processi, dagli stakeholder coinvolti, dalla complessità dei ruoli e dei permessi, dalle integrazioni richieste e dal livello di prototipazione concordato.</p>
         </div>
         <div class="holo glow-wine" style="padding:36px;">
@@ -289,7 +301,7 @@ import Layout from "../layouts/Layout.astro";
         <div class="eyebrow center" style="justify-content:center;">Prossimo passo</div>
         <h2 style="margin-top:14px;">Hai un software in testa, ma non ancora una direzione chiara?</h2>
         <p>Portami il processo, gli utenti coinvolti e il problema che vuoi risolvere. Prima capiamo cosa deve esistere davvero, poi decidiamo come svilupparlo.</p>
-        <div class="cta-row"><a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota la call di triage</a></div>
+        <div class="cta-row"><a class="btn btn-primary btn-lg magnetic" href="https://calendly.com/mirandauxdesigner/30min" target="_blank" rel="noopener"><i data-lucide="calendar-check" class="ic"></i> Prenota un primo confronto</a></div>
       </div>
     </div>
   </section>
